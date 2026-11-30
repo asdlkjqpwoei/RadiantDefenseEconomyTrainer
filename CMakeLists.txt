@@ -82,7 +82,7 @@ add_executable(RadiantDefenseEconomyTrainer WIN32
   src/TrainerForm.cs
 )
 set_target_properties(RadiantDefenseEconomyTrainer PROPERTIES
-  OUTPUT_NAME "Radiant Defense Economy Trainer"
+  OUTPUT_NAME "RadiantDefenseEconomyTrainer"
   VS_DOTNET_STARTUP_OBJECT "Program"
   VS_GLOBAL_ApplicationManifest "${CMAKE_CURRENT_SOURCE_DIR}/app.manifest"
   VS_GLOBAL_OutputType "WinExe"
